@@ -1,2 +1,2 @@
 # toore
-toore website
+toore website (toore.co.id)
